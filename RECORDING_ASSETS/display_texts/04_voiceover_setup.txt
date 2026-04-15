@@ -1,0 +1,18 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5 DIFFERENT VOICES NEEDED:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎙️ Narrator — calm, neutral male voice
+
+🔵 ChatGPT — thoughtful, slightly serious
+
+🔴 Gemini — confident, aggressive
+
+🟣 Claude — soft, gentle
+
+🟢 Grok — casual, funny
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Use ElevenLabs or MiniMax
+Generate each character's lines separately
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

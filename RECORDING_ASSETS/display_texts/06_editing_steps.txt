@@ -1,0 +1,35 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAPCUT EDITING CHECKLIST:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ 9:16 vertical format (1080x1920)
+
+✅ Add all clips in order
+
+✅ Match scene duration to voiceover
+
+✅ Add keyframes:
+   Start → normal
+   End → slight zoom in
+
+✅ Add transitions
+   (Cut or Quick Fade)
+
+✅ Add character name labels
+   "ChatGPT:" "Gemini:" "Claude:" "Grok:"
+
+✅ Add voiceover tracks
+
+✅ Sync clips with audio
+
+✅ Auto-generate captions
+   (bold, colorful font)
+
+✅ Add dramatic background music
+   DROP music when Grok speaks!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total: 45-90 seconds
+Each character: 10-15 seconds
+Grok goes LAST, gets most time
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
