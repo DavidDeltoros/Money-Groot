@@ -1,0 +1,26 @@
+# API keys and secrets
+.env
+*.key
+
+# Generated outputs
+voice_output/
+scene_output/
+*.mp3
+*.wav
+*.png
+*.jpg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
