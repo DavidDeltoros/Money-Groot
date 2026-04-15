@@ -71,29 +71,19 @@ Now, because of my master prompt, all you need to do is - pick one idea, send it
 
 The script always follows this structure: set up the dilemma, ask all 4 AIs the same question, each AI responds in their own style, and Grok finds the option nobody expected.
 
-[STEP 2: VOICEOVER — 3:00-3:15]
-
 You need 5 different voices — one narrator and 4 AI characters.
 
 Use ElevenLabs. Sign up — the free tier gets you started, but for regular production you'll need the Starter plan at around $5 a month.
 
 Pick voices that match each character's personality and generate each line separately.
 
----VISUAL: Fast-forward screen recording. Show picking voices, generating lines, downloading files. Keep it under 10 seconds. Don't linger.---
-
-[STEP 3: VISUALS — 3:15-3:50]
-
 Take the second prompt from my document — the image generation prompt — and paste it into ChatGPT together with your first scene description.
 
 It will generate a detailed image prompt for that moment. Repeat this with every scene to build your full prompt list.
 
----VISUAL: Show the scene list on screen briefly. Do NOT narrate each scene.---
-
 On screen you can see all the scenes you'll need.
 
 Now take each prompt, go to Gemini, paste it, set the size to 9 by 16, generate, and download. Repeat for all scenes. Add every image to one folder.
-
-[STEP 4: ANIMATION — 3:50-4:30]
 
 Add all your files to a folder. Now go to Kling AI. We're using the Google Veo 3.1 model.
 
@@ -103,31 +93,19 @@ Animate EVERY scene. Don't leave anything static — that's what separates this 
 
 Now here's the key so this doesn't look like AI slop: be specific in your prompts. Describe camera movement, lighting direction, mood, even texture. If the output still looks flat, run it through an upscaler — Topaz, or any free AI upscaler. The difference between slop and cinematic is always in the details.
 
-[STEP 5: EDITING — 4:30-5:05]
-
 Once you have all your clips — put them side by side with Polemod's videos. You'll see they're 95% the same quality.
 
 And we haven't spent a single dollar. Polemod spends around $150 per video.
 
----VISUAL: Split screen comparison — your generated clip vs. a Polemod clip. Let viewers see the match.---
-
 Now open CapCut. All you need to do: add your clips in order, match them to voiceover timing, add smooth transitions between scenes, and auto-generate captions in whatever style you like.
-
----VISUAL: Fast-forward CapCut editing. 10-15 seconds max. Show clips being placed, transitions, captions.---
 
 Keep total length between 45 and 90 seconds. Each character gets 10 to 15 seconds. Grok always goes last and gets the most time. Add dramatic music during the setup — then drop it completely when Grok speaks. The silence makes his punchline land.
 
-[FINAL RESULT — 5:05-5:35]
-
 Now let's see the final result of the video we made.
-
----VISUAL: Play the completed Short start to finish. Full screen. No interruptions. Let it breathe.---
 
 I think it's very close to what Polemod is doing. And remember — these videos can generate hundreds of millions of views if you do it right.
 
 Now think about bending this into sports, history, gaming, or anything else. If you execute fast, you have a chance to own the niche before anyone else does — exactly like Polemod did.
-
-[CTA — 5:35-5:55]
 
 Thanks to Tim Danilov for sharing the Niche Bending strategy. If you want to learn more, you can check out his Twitter profile — link in the description.
 
